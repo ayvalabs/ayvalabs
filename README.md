@@ -11,7 +11,7 @@ pet-health models, all developed in the open.
 <!-- TODO: swap in real handles once finalized -->
 [![License: MIT](https://img.shields.io/badge/License-MIT-14b8a6.svg)](LICENSE)
 [![Build in public](https://img.shields.io/badge/building-in%20public-ff69b4.svg)](#-follow-the-build)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2.svg)](#-follow-the-build)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2.svg)](https://discord.gg/openpaw)
 [![X](https://img.shields.io/badge/X-@OpenPaw-000000.svg)](https://x.com/OpenPaw)
 
 </div>
@@ -86,7 +86,7 @@ Full detail in [openpaw-docs/roadmap.md](https://github.com/ayvalabs/openpaw-doc
 
 - ⭐ **Star** the repos above — it genuinely helps us reach more makers
 - 🐦 **X:** [@OpenPaw](https://x.com/OpenPaw) — devlog, almost daily
-- 💬 **Discord:** live build-log feed + community *(invite link coming)*
+- 💬 **[Discord](https://discord.gg/openpaw)** · ✈️ **[Telegram](https://t.me/OpenPaw)** — live build-log feed + community
 - 📩 **Waitlist:** be first to back the crowdfunder *(via the website)*
 
 ## 🛠️ Tech stack
